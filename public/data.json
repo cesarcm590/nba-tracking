@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-08T16:18:21.412979Z",
+  "last_updated": "2026-12-09T15:24:57.409641Z",
   "season": "2026-27",
   "metrics": {
-    "n_games": 288,
+    "n_games": 290,
     "mae_home": 9.9,
     "mae_away": 10.3,
     "mae_total": 15.8,
@@ -10,30 +10,7 @@
     "mae_vegas_total": 14.4,
     "n_invalid": 12
   },
-  "predictions_today": [
-    {
-      "game_id": "ESPN_401937079",
-      "home": "ATL",
-      "away": "BOS",
-      "pred_home": 107.7,
-      "pred_away": 108.2,
-      "pred_total": 216.0,
-      "vegas_ou": 217.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401937080",
-      "home": "MEM",
-      "away": "SA",
-      "pred_home": 112.5,
-      "pred_away": 111.2,
-      "pred_total": 223.7,
-      "vegas_ou": 219.5,
-      "actual_home": null,
-      "actual_away": null
-    }
-  ],
+  "predictions_today": [],
   "history": [
     {
       "game_id": "ESPN_401937079",
@@ -47,12 +24,12 @@
       "pred_home": 107.7,
       "pred_away": 108.2,
       "pred_total": 216.0,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 97,
+      "actual_away": 111,
+      "actual_total": 208,
       "vegas_ou": 217.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 8.0,
+      "error_vegas": 9.5
     },
     {
       "game_id": "ESPN_401937080",
@@ -66,12 +43,12 @@
       "pred_home": 112.5,
       "pred_away": 111.2,
       "pred_total": 223.7,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 91,
+      "actual_away": 109,
+      "actual_total": 200,
       "vegas_ou": 219.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 23.7,
+      "error_vegas": 19.5
     },
     {
       "game_id": "ESPN_401937103",
@@ -5961,8 +5938,13 @@
       "status": "Out"
     },
     {
-      "team": "MEM",
-      "player": "Cedric Coward",
+      "team": "LAL",
+      "player": "Austin Reaves",
+      "status": "Day-To-Day"
+    },
+    {
+      "team": "LAL",
+      "player": "Luka Doncic",
       "status": "Day-To-Day"
     },
     {
@@ -5988,11 +5970,6 @@
     {
       "team": "MEM",
       "player": "Richie Saunders",
-      "status": "Out"
-    },
-    {
-      "team": "MEM",
-      "player": "Scotty Pippen Jr.",
       "status": "Out"
     },
     {
@@ -6159,6 +6136,21 @@
       "team": "POR",
       "player": "Yang Hansen",
       "status": "Out"
+    },
+    {
+      "team": "SA",
+      "player": "Dylan Harper",
+      "status": "Day-To-Day"
+    },
+    {
+      "team": "SA",
+      "player": "Keldon Johnson",
+      "status": "Day-To-Day"
+    },
+    {
+      "team": "SA",
+      "player": "Luke Kornet",
+      "status": "Day-To-Day"
     },
     {
       "team": "SA",
