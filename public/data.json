@@ -1,162 +1,109 @@
 {
-  "last_updated": "2026-12-16T13:04:47.353406Z",
+  "last_updated": "2026-12-17T13:04:43.588983Z",
   "season": "2026-27",
   "metrics": {
-    "n_games": 331,
-    "mae_home": 9.9,
-    "mae_away": 10.2,
-    "mae_total": 15.5,
-    "rmse_total": 19.6,
-    "mae_vegas_total": 14.2,
+    "n_games": 344,
+    "mae_home": 9.7,
+    "mae_away": 10.1,
+    "mae_total": 15.4,
+    "rmse_total": 19.4,
+    "mae_vegas_total": 14.1,
     "n_invalid": 12
   },
   "predictions_today": [
     {
-      "game_id": "ESPN_401910117",
-      "home": "BOS",
-      "away": "WSH",
-      "pred_home": 112.7,
-      "pred_away": 109.2,
-      "pred_total": 221.9,
-      "vegas_ou": 218.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910118",
-      "home": "CHA",
-      "away": "LAC",
-      "pred_home": 107.5,
-      "pred_away": 110.9,
-      "pred_total": 218.3,
-      "vegas_ou": 213.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910119",
-      "home": "DET",
-      "away": "PHX",
-      "pred_home": 109.6,
-      "pred_away": 106.5,
-      "pred_total": 216.0,
-      "vegas_ou": 215.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910120",
+      "game_id": "ESPN_401910130",
       "home": "IND",
-      "away": "GS",
-      "pred_home": 117.3,
-      "pred_away": 109.5,
-      "pred_total": 226.8,
-      "vegas_ou": 232.5,
+      "away": "POR",
+      "pred_home": 115.8,
+      "pred_away": 108.3,
+      "pred_total": 224.1,
+      "vegas_ou": 227.5,
       "actual_home": null,
       "actual_away": null
     },
     {
-      "game_id": "ESPN_401910121",
-      "home": "ORL",
-      "away": "CLE",
-      "pred_home": 114.8,
-      "pred_away": 106.5,
-      "pred_total": 221.3,
-      "vegas_ou": 218.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910122",
-      "home": "BKN",
+      "game_id": "ESPN_401910131",
+      "home": "PHI",
       "away": "DAL",
-      "pred_home": 110.6,
-      "pred_away": 112.0,
-      "pred_total": 222.6,
-      "vegas_ou": 224.5,
+      "pred_home": 109.7,
+      "pred_away": 117.3,
+      "pred_total": 226.9,
+      "vegas_ou": 225.5,
       "actual_home": null,
       "actual_away": null
     },
     {
-      "game_id": "ESPN_401910123",
-      "home": "TOR",
-      "away": "SA",
-      "pred_home": 109.5,
-      "pred_away": 111.1,
-      "pred_total": 220.6,
-      "vegas_ou": 218.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910124",
-      "home": "CHI",
-      "away": "UTAH",
-      "pred_home": 117.5,
-      "pred_away": 110.3,
-      "pred_total": 227.8,
-      "vegas_ou": 235.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910125",
-      "home": "MEM",
-      "away": "MIA",
-      "pred_home": 109.5,
-      "pred_away": 110.1,
-      "pred_total": 219.7,
-      "vegas_ou": 229.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910126",
-      "home": "NO",
-      "away": "NY",
-      "pred_home": 111.2,
-      "pred_away": 115.9,
-      "pred_total": 227.1,
-      "vegas_ou": 222.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910127",
-      "home": "OKC",
-      "away": "SAC",
-      "pred_home": 117.5,
-      "pred_away": 110.1,
-      "pred_total": 227.6,
-      "vegas_ou": 226.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910128",
-      "home": "HOU",
-      "away": "MIL",
-      "pred_home": 115.2,
-      "pred_away": 110.0,
-      "pred_total": 225.2,
-      "vegas_ou": 228.5,
-      "actual_home": null,
-      "actual_away": null
-    },
-    {
-      "game_id": "ESPN_401910129",
-      "home": "MIN",
-      "away": "LAL",
-      "pred_home": 116.6,
-      "pred_away": 113.2,
-      "pred_total": 229.8,
-      "vegas_ou": 226.5,
+      "game_id": "ESPN_401910132",
+      "home": "DEN",
+      "away": "ATL",
+      "pred_home": 113.7,
+      "pred_away": 112.5,
+      "pred_total": 226.2,
+      "vegas_ou": 233.5,
       "actual_home": null,
       "actual_away": null
     }
   ],
   "history": [
     {
+      "game_id": "ESPN_401910130",
+      "date": "2026-12-17",
+      "home": "IND",
+      "away": "POR",
+      "model_version": "v20261214-f3",
+      "predicted_at": "2026-12-17T13:04:43.320687",
+      "tip_off": "2026-12-18T00:00:00",
+      "valid": true,
+      "pred_home": 115.8,
+      "pred_away": 108.3,
+      "pred_total": 224.1,
+      "actual_home": null,
+      "actual_away": null,
+      "actual_total": null,
+      "vegas_ou": 227.5,
+      "error_total": null,
+      "error_vegas": null
+    },
+    {
+      "game_id": "ESPN_401910131",
+      "date": "2026-12-17",
+      "home": "PHI",
+      "away": "DAL",
+      "model_version": "v20261214-f3",
+      "predicted_at": "2026-12-17T13:04:43.320687",
+      "tip_off": "2026-12-18T00:00:00",
+      "valid": true,
+      "pred_home": 109.7,
+      "pred_away": 117.3,
+      "pred_total": 226.9,
+      "actual_home": null,
+      "actual_away": null,
+      "actual_total": null,
+      "vegas_ou": 225.5,
+      "error_total": null,
+      "error_vegas": null
+    },
+    {
+      "game_id": "ESPN_401910132",
+      "date": "2026-12-17",
+      "home": "DEN",
+      "away": "ATL",
+      "model_version": "v20261214-f3",
+      "predicted_at": "2026-12-17T13:04:43.320687",
+      "tip_off": "2026-12-18T02:00:00",
+      "valid": true,
+      "pred_home": 113.7,
+      "pred_away": 112.5,
+      "pred_total": 226.2,
+      "actual_home": null,
+      "actual_away": null,
+      "actual_total": null,
+      "vegas_ou": 233.5,
+      "error_total": null,
+      "error_vegas": null
+    },
+    {
       "game_id": "ESPN_401910117",
       "date": "2026-12-16",
       "home": "BOS",
@@ -168,12 +115,12 @@
       "pred_home": 112.7,
       "pred_away": 109.2,
       "pred_total": 221.9,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 119,
+      "actual_away": 114,
+      "actual_total": 233,
       "vegas_ou": 218.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 11.1,
+      "error_vegas": 14.5
     },
     {
       "game_id": "ESPN_401910118",
@@ -187,12 +134,12 @@
       "pred_home": 107.5,
       "pred_away": 110.9,
       "pred_total": 218.3,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 109,
+      "actual_away": 86,
+      "actual_total": 195,
       "vegas_ou": 213.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 23.3,
+      "error_vegas": 18.5
     },
     {
       "game_id": "ESPN_401910119",
@@ -206,12 +153,12 @@
       "pred_home": 109.6,
       "pred_away": 106.5,
       "pred_total": 216.0,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 108,
+      "actual_away": 120,
+      "actual_total": 228,
       "vegas_ou": 215.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 12.0,
+      "error_vegas": 12.5
     },
     {
       "game_id": "ESPN_401910120",
@@ -225,12 +172,12 @@
       "pred_home": 117.3,
       "pred_away": 109.5,
       "pred_total": 226.8,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 129,
+      "actual_away": 106,
+      "actual_total": 235,
       "vegas_ou": 232.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 8.2,
+      "error_vegas": 2.5
     },
     {
       "game_id": "ESPN_401910121",
@@ -244,12 +191,12 @@
       "pred_home": 114.8,
       "pred_away": 106.5,
       "pred_total": 221.3,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 112,
+      "actual_away": 130,
+      "actual_total": 242,
       "vegas_ou": 218.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 20.7,
+      "error_vegas": 23.5
     },
     {
       "game_id": "ESPN_401910122",
@@ -263,12 +210,12 @@
       "pred_home": 110.6,
       "pred_away": 112.0,
       "pred_total": 222.6,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 118,
+      "actual_away": 124,
+      "actual_total": 242,
       "vegas_ou": 224.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 19.4,
+      "error_vegas": 17.5
     },
     {
       "game_id": "ESPN_401910123",
@@ -282,12 +229,12 @@
       "pred_home": 109.5,
       "pred_away": 111.1,
       "pred_total": 220.6,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 93,
+      "actual_away": 106,
+      "actual_total": 199,
       "vegas_ou": 218.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 21.6,
+      "error_vegas": 19.5
     },
     {
       "game_id": "ESPN_401910124",
@@ -301,12 +248,12 @@
       "pred_home": 117.5,
       "pred_away": 110.3,
       "pred_total": 227.8,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 131,
+      "actual_away": 96,
+      "actual_total": 227,
       "vegas_ou": 235.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 0.8,
+      "error_vegas": 8.5
     },
     {
       "game_id": "ESPN_401910125",
@@ -320,12 +267,12 @@
       "pred_home": 109.5,
       "pred_away": 110.1,
       "pred_total": 219.7,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 113,
+      "actual_away": 106,
+      "actual_total": 219,
       "vegas_ou": 229.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 0.7,
+      "error_vegas": 10.5
     },
     {
       "game_id": "ESPN_401910126",
@@ -339,12 +286,12 @@
       "pred_home": 111.2,
       "pred_away": 115.9,
       "pred_total": 227.1,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 113,
+      "actual_away": 114,
+      "actual_total": 227,
       "vegas_ou": 222.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 0.1,
+      "error_vegas": 4.5
     },
     {
       "game_id": "ESPN_401910127",
@@ -358,12 +305,12 @@
       "pred_home": 117.5,
       "pred_away": 110.1,
       "pred_total": 227.6,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 113,
+      "actual_away": 102,
+      "actual_total": 215,
       "vegas_ou": 226.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 12.6,
+      "error_vegas": 11.5
     },
     {
       "game_id": "ESPN_401910128",
@@ -377,12 +324,12 @@
       "pred_home": 115.2,
       "pred_away": 110.0,
       "pred_total": 225.2,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 122,
+      "actual_away": 111,
+      "actual_total": 233,
       "vegas_ou": 228.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 7.8,
+      "error_vegas": 4.5
     },
     {
       "game_id": "ESPN_401910129",
@@ -396,12 +343,12 @@
       "pred_home": 116.6,
       "pred_away": 113.2,
       "pred_total": 229.8,
-      "actual_home": null,
-      "actual_away": null,
-      "actual_total": null,
+      "actual_home": 118,
+      "actual_away": 121,
+      "actual_total": 239,
       "vegas_ou": 226.5,
-      "error_total": null,
-      "error_vegas": null
+      "error_total": 9.2,
+      "error_vegas": 12.5
     },
     {
       "game_id": "ESPN_401910115",
@@ -6949,11 +6896,6 @@
     },
     {
       "team": "BKN",
-      "player": "Day'Ron Sharpe",
-      "status": "Day-To-Day"
-    },
-    {
-      "team": "BKN",
       "player": "Moritz Wagner",
       "status": "Out"
     },
@@ -6965,12 +6907,17 @@
     {
       "team": "BOS",
       "player": "Derrick White",
-      "status": "Day-To-Day"
+      "status": "Out"
+    },
+    {
+      "team": "BOS",
+      "player": "Paul George",
+      "status": "Out"
     },
     {
       "team": "BOS",
       "player": "Payton Pritchard",
-      "status": "Day-To-Day"
+      "status": "Out"
     },
     {
       "team": "CHA",
@@ -6983,19 +6930,9 @@
       "status": "Out"
     },
     {
-      "team": "CHI",
-      "player": "Leonard Miller",
-      "status": "Out"
-    },
-    {
       "team": "CLE",
       "player": "Nae'Qwan Tomlin",
       "status": "Out"
-    },
-    {
-      "team": "DAL",
-      "player": "Jett Howard",
-      "status": "Day-To-Day"
     },
     {
       "team": "DAL",
@@ -7004,12 +6941,17 @@
     },
     {
       "team": "DAL",
-      "player": "P.J. Washington",
-      "status": "Day-To-Day"
+      "player": "Dereck Lively II",
+      "status": "Out"
     },
     {
       "team": "DAL",
-      "player": "Dereck Lively II",
+      "player": "Jett Howard",
+      "status": "Out"
+    },
+    {
+      "team": "DAL",
+      "player": "P.J. Washington",
       "status": "Out"
     },
     {
@@ -7020,6 +6962,11 @@
     {
       "team": "DAL",
       "player": "Tarik Biberovic",
+      "status": "Out"
+    },
+    {
+      "team": "DAL",
+      "player": "Tobi Lawal",
       "status": "Out"
     },
     {
@@ -7034,7 +6981,7 @@
     },
     {
       "team": "DET",
-      "player": "Jalen Duren",
+      "player": "Isaiah Joe",
       "status": "Out"
     },
     {
@@ -7054,8 +7001,8 @@
     },
     {
       "team": "GS",
-      "player": "Draymond Green",
-      "status": "Day-To-Day"
+      "player": "De'Anthony Melton",
+      "status": "Out"
     },
     {
       "team": "GS",
@@ -7073,9 +7020,9 @@
       "status": "Out"
     },
     {
-      "team": "HOU",
-      "player": "Alperen Sengun",
-      "status": "Day-To-Day"
+      "team": "GS",
+      "player": "Stephen Curry",
+      "status": "Out"
     },
     {
       "team": "IND",
@@ -7114,12 +7061,12 @@
     },
     {
       "team": "LAL",
-      "player": "Luka Doncic",
-      "status": "Day-To-Day"
+      "player": "Bronny James",
+      "status": "Out"
     },
     {
       "team": "LAL",
-      "player": "Bronny James",
+      "player": "Cameron Carr",
       "status": "Out"
     },
     {
@@ -7144,6 +7091,11 @@
     },
     {
       "team": "MEM",
+      "player": "Quinten Post",
+      "status": "Out"
+    },
+    {
+      "team": "MEM",
       "player": "Richie Saunders",
       "status": "Out"
     },
@@ -7153,23 +7105,18 @@
       "status": "Out"
     },
     {
-      "team": "MIA",
-      "player": "Nikola Jovic",
-      "status": "Day-To-Day"
+      "team": "MIL",
+      "player": "Jaime Jaquez Jr.",
+      "status": "Out"
+    },
+    {
+      "team": "MIL",
+      "player": "Kasparas Jakucionis",
+      "status": "Out"
     },
     {
       "team": "MIL",
       "player": "Kyle Kuzma",
-      "status": "Day-To-Day"
-    },
-    {
-      "team": "MIL",
-      "player": "Nate Ament",
-      "status": "Day-To-Day"
-    },
-    {
-      "team": "MIL",
-      "player": "Jaime Jaquez Jr.",
       "status": "Out"
     },
     {
@@ -7178,18 +7125,18 @@
       "status": "Out"
     },
     {
-      "team": "MIN",
-      "player": "Joan Beringer",
-      "status": "Day-To-Day"
-    },
-    {
-      "team": "MIN",
-      "player": "Terrence Shannon Jr.",
-      "status": "Day-To-Day"
+      "team": "MIL",
+      "player": "Nate Ament",
+      "status": "Out"
     },
     {
       "team": "MIN",
       "player": "Anthony Edwards",
+      "status": "Out"
+    },
+    {
+      "team": "MIN",
+      "player": "Bones Hyland",
       "status": "Out"
     },
     {
@@ -7199,8 +7146,18 @@
     },
     {
       "team": "MIN",
-      "player": "Jaylen Clark",
+      "player": "Joan Beringer",
       "status": "Out"
+    },
+    {
+      "team": "MIN",
+      "player": "Terrence Shannon Jr.",
+      "status": "Out"
+    },
+    {
+      "team": "NO",
+      "player": "AJ Johnson",
+      "status": "Day-To-Day"
     },
     {
       "team": "NO",
@@ -7229,7 +7186,7 @@
     },
     {
       "team": "OKC",
-      "player": "Isaiah Hartenstein",
+      "player": "Alex Caruso",
       "status": "Day-To-Day"
     },
     {
@@ -7240,6 +7197,11 @@
     {
       "team": "OKC",
       "player": "Chet Holmgren",
+      "status": "Out"
+    },
+    {
+      "team": "OKC",
+      "player": "Isaiah Hartenstein",
       "status": "Out"
     },
     {
@@ -7276,6 +7238,11 @@
       "team": "ORL",
       "player": "Paolo Banchero",
       "status": "Out"
+    },
+    {
+      "team": "PHI",
+      "player": "Labaron Philon Jr.",
+      "status": "Day-To-Day"
     },
     {
       "team": "PHI",
@@ -7344,11 +7311,6 @@
     },
     {
       "team": "SA",
-      "player": "Dylan Harper",
-      "status": "Out"
-    },
-    {
-      "team": "SA",
       "player": "Jayden Quaintance",
       "status": "Out"
     },
@@ -7363,9 +7325,9 @@
       "status": "Out"
     },
     {
-      "team": "SAC",
-      "player": "Keegan Murray",
-      "status": "Day-To-Day"
+      "team": "SA",
+      "player": "Tobias Harris",
+      "status": "Out"
     },
     {
       "team": "SAC",
@@ -7375,7 +7337,12 @@
     {
       "team": "TOR",
       "player": "Collin Murray-Boyles",
-      "status": "Day-To-Day"
+      "status": "Out"
+    },
+    {
+      "team": "TOR",
+      "player": "Jamison Battle",
+      "status": "Out"
     },
     {
       "team": "TOR",
@@ -7396,11 +7363,6 @@
       "team": "UTAH",
       "player": "Josh Green",
       "status": "Out"
-    },
-    {
-      "team": "WSH",
-      "player": "Alex Sarr",
-      "status": "Day-To-Day"
     },
     {
       "team": "WSH",
